@@ -15,6 +15,6 @@ The 'Position' value defines where that label is with respect to the level line.
 
 |L.Position | Label Placement |
 | ----------- | ----------- |
-| "a" | Above the level (default) |
-| "l" | In line with the level |
-| "b" | Below the level |
+| `"a"` | Above the level (default) |
+| `"l"` | In line with the level |
+| `"b"` | Below the level |
