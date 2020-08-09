@@ -11,4 +11,10 @@ Branches split the level so that separate decay channels can be easily different
 
 The level object also has a 'Label' which is automatically set to the energy + "keV".
 
-The 'Position' value defines where that label is with respect to the level line. Its default value is "a" for above. It can be manually set to "b" for below when there are close together states using `L.Position = "b"`.
+The 'Position' value defines where that label is with respect to the level line. Its default value is "a" for above. It can be manually set to change the position using `L.Position = "b"`. The positional arguments are described here:
+
+|L.Position | Label Placement |
+| ----------- | ----------- |
+| "a" | Above the level (default) |
+| "l" | In line with the level |
+| "b" | Below the level |
