@@ -4,8 +4,9 @@ This info contains:
 * Energy
 * Colour
 * Width
-* Position
 * Branches
+* Label
+* Position
 
 Branches split the level so that separate decay channels can be easily differentiated.
 
